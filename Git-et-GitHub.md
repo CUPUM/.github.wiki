@@ -17,7 +17,13 @@ Typiquement, en tant qu'utilisateur nous n'intervenons jamais directement sur le
 
 ### Branches
 
-_À venir_
+#### Branche principale
+
+Cette branche portant typiquement le nom `main` ou `master` est celle utilisée par défaut. Elle représente l'état de référence du projet. Par exemple, dans le cas d'un projet de développement (site web ou logiciel), le contenu de cette branche correspond généralement aux fichiers sources de la plus récente version stable diffusée.
+
+#### Branches secondaires
+
+Les participants d'un projet peuvent créer leur propre(s) branche(s) pour diverger temporairement du flux principal des activités. Il devient alors possible de travailler sur le projet avec un récit de modification indépendant des autres activités pour la durée de vie de la branche. Une fois que l'état souhaité des modifications est atteint, nous pouvons réintégrer le travail de cette branche secondaire en le fusionnant à la branche principale.
 
 ### Fonctionnement et commandes
 
