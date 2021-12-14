@@ -1,6 +1,6 @@
-## Noms des dépôts (repos)
+## Nomenclature des dépôts (repos)
 
-## Noms des fichiers
+## Nomenclature des fichiers
 
 ## Message des _commit_
 
