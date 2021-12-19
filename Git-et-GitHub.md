@@ -1,7 +1,7 @@
 ## _Git_
 
 [_Git_](https://git-scm.com/) est un système libre (_open source_) de contrôle de version qui permet de gérer rigoureusement les fichiers sources d'un projet et de conserver le récit complet des modifications. Dans un projet _git_, l'historique des versions est maintenu à travers un principe de détection de différences (dit _diffing_ en anglais) permettant d'enregistrer uniquement les modifications qui distinguent les versions plutôt que les fichiers complets propres à chacune des versions.
-Ce système a initialement été développé par le créateur de Linux, [Linus Torvalds](https://fr.wikipedia.org/wiki/Linus_Torvalds).
+À l'origine, ce système a été conçu et développé par le créateur de Linux [Linus Torvalds](https://fr.wikipedia.org/wiki/Linus_Torvalds).
 
 ### Dépôt
 
