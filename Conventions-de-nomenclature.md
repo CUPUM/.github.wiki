@@ -6,6 +6,14 @@ Les dépôts git créés dans le contexte des activités de la CUPUM devraient r
 - la séparation des sections du titre ou la délimitation souhaitée de termes se font uniquement à l'aide de tirets **simples** `-`;
 - l'utilisation de chiffres est permise.
 
+```
+voici-un-bon-exemple-de-kebab-case ✔️
+
+Voici-Un-Exemple--Mauvais 🚫
+
+en_voici_un_autre 🚫
+```
+
 ### Gabarits de noms pour les dépôts selon les différents types d'activité entrepris par la chaire
 
 (Cette partie est en construction)
