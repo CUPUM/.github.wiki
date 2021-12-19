@@ -14,7 +14,7 @@ Voici-Un-Exemple--Mauvais 🚫
 en_voici_un_autre 🚫
 ```
 
-### Gabarits de noms pour les dépôts selon les différents types d'activité entrepris par la chaire
+### Gabarits de noms pour les dépôts selon le type d'activité
 
 (Cette partie est en construction)
 | Type d'activité | Gabarit |
