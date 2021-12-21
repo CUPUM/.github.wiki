@@ -4,7 +4,7 @@ Les dépôts git créés dans le contexte des activités de la CUPUM devraient �
 
 - les caractères alphabétiques doivent être uniquement en minuscule;
 - l'utilisation de chiffres est permise;
-- la séparation des sections du titre ou la délimitation souhaitée de termes se font uniquement à l'aide de tirets bas **simples** `_`;
+- la séparation des sections du titre ou la délimitation souhaitée de termes se font uniquement à l'aide de tirets bas **simples** (_underscores_): `_`.
 
 ```yml
 voici_un_bon_exemple_de_titre ✔️
