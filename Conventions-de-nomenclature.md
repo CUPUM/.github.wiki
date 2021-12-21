@@ -1,27 +1,18 @@
 ## Nomenclature des dépôts (_repos_)
 
-Les dépôts git créés dans le contexte des activités de la CUPUM devraient respecter le système dit «&nbsp;**_kebab-case_**&nbsp;». Cette convention prescrit de composer des noms où:
+Les dépôts git créés dans le contexte des activités de la CUPUM devraient être nommés selon le système dit «&nbsp;**snake_case_**&nbsp;». Cette convention prescrit de composer des noms avec:
 
-- les caractères alphabétiques doivent être uniquement des minuscules;
-- la séparation des sections du titre ou la délimitation souhaitée de termes se font uniquement à l'aide de tirets **simples** `-`;
-- l'utilisation de chiffres est permise.
+- les caractères alphabétiques doivent être uniquement en minuscule;
+- l'utilisation de chiffres est permise;
+- la séparation des sections du titre ou la délimitation souhaitée de termes se font uniquement à l'aide de tirets bas **simples** `_`;
 
+```yml
+voici_un_bon_exemple_de_titre ✔️
+
+Voici-Un-Exemple__Mauvais 🚫
+
+en-voici-un-autre 🚫
 ```
-voici-un-bon-exemple-de-kebab-case ✔️
-
-Voici-Un-Exemple--Mauvais 🚫
-
-en_voici_un_autre 🚫
-```
-
-### Gabarits de noms pour les dépôts selon le type d'activité
-
-(Cette partie est en construction)
-| Type d'activité | Gabarit |
-| --- | --- |
-| Cours d'enseignement magistral ou de type atelier | `cours-[sigle du cours]` |
-| Projet de recherche et/ou de développement (logiciel, web, etc.) | `projet-[nom du projet]` |
-| Atelier WAT-UNESCO | `wat-[année]-[nom de l'atelier]` |
 
 ## Nomenclature des fichiers
 
