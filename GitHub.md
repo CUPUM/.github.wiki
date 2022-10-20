@@ -36,7 +36,7 @@ The _Git_ archiving system comes with a rather dry command language. As we will 
 While these can look simple after some time familiarising yourself with them, it is worth noting that there also are some more complex ones used to handle a variety of situations (ex.: to resolve conflicts when users are trying to merge two different states of a repository branch).
 
 
-> 💬
+> ℹ️ __Documentations__
 > 
 > As a more general note, notice above we shared links to [Git's website](https://git-scm.com/) where pages present in details some commands. Such sections of a tool's website are usually referred to as _docs_ (short for documentation). It is a very common practice in the digital world to offer an exhaustive public documentation to users to ensure they can learn how to use their tools in-depth. For example, GitHub also has its own docs, with articles on wide variety of subjects: https://docs.github.com/en.
 
