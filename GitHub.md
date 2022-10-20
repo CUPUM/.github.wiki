@@ -6,7 +6,7 @@ Qui plus est, le site propose un ensemble d'outils et de canaux de communication
 
 ### First of all, what is _Git_?
 
-If you are new to the Git ecosystem and haven't read our [[short introduction on the basic concepts of Git|Git]], we strongly encourage you head over to [[__Git__|Git]] section of the wiki before diving into the current page's content.
+If you are new to the Git ecosystem and haven't read our [[short introduction on the basic concepts of Git|Git]], we strongly encourage you head over to the [[Git|Git]] section of the wiki before diving into the current page's content.
 
 <p align="right">p.s.: You can navigate to there using the sidebar 👉</p>
 
