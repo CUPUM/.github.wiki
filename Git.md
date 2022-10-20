@@ -9,7 +9,9 @@
 [to do: translate...]
 Traditionnellement, _git_ prescrit aux utilisateurs un [ensemble de commandes](https://git-scm.com/docs) à exécuter dans une console (par exemple, _Terminal_ sur MacOS ou _CMD_ sur Windows), à partir de l'intérieur d'un dépôt, pour produire des effets spécifiques. Si vous désirez utiliser _git_ localement, sur votre propre ordinateur plutôt que via un fureteur, votre ordinateur aura besoin d'une interface afin d'interpréter les commandes. Les utilisateurs qui ne cherchent qu'à utiliser des fonctionnalités de base de _git_ peuvent aujourd'hui profiter d'interfaces graphiques qui simplifient l'utilisation de _git_ via des boutons et des champs d'entrée de texte (voir plus bas). Si vous désirez quand même explorer l'interface de ligne de commande, vous devrez [télécharger la version adéquate pour votre système d'exploitation](https://git-scm.com/download).
 
-#### Repositories (_repos_)
+#### Repositories
+
+The repository (often shortened as __repo__) is the basis of all projects adopting Git as their archiving system.
 
 [to do: translate...]
 Le «&nbsp;dépôt&nbsp;» (ou plus souvent «&nbsp;_repo_&nbsp;» de l'anglais «&nbsp;_repository_&nbsp;») est la base de tous les projets adoptant le système _git_.
