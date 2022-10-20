@@ -34,6 +34,8 @@ Cette branche portant typiquement le nom `main` ou `master` est celle utilisée 
 
 Les participants d'un projet peuvent créer leur propre(s) branche(s) pour diverger temporairement du flux principal des activités. Il devient alors possible de travailler sur le projet avec un récit de modification indépendant des autres activités pour la durée de vie de la branche. Une fois que l'état souhaité des modifications est atteint, nous pouvons réintégrer le travail de cette branche secondaire en le fusionnant à la branche principale.
 
+#### Common commands
+
 #### A few useful links on Git
 
 The _Git_ archiving system comes with a rather dry command language. As we will see below, as a user you can use different tools to interact with git using higher-level and simplified interfaces (more human-readable commands, graphical interfaces, etc.). In these cases, the tools will generally handle the lower-level _Git_ commands themselves, but it can still be useful and interesting to know what these underlying building blocks are, or at least have an idea of what they look like. Here are a few documentation links on some of the most commonly used git commands:
