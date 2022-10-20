@@ -4,7 +4,7 @@
 [_Git_](https://git-scm.com/) est un système libre (_open source_) de contrôle de version qui permet de gérer rigoureusement les fichiers sources d'un projet et de conserver le récit complet des modifications. Dans un projet _git_, l'historique des versions est maintenu à travers un principe de détection de différences (dit _diffing_ en anglais) permettant d'enregistrer uniquement les modifications qui distinguent les versions plutôt que les fichiers complets propres à chacune des versions.
 À l'origine, ce système a été conçu et développé par le créateur de Linux [Linus Torvalds](https://fr.wikipedia.org/wiki/Linus_Torvalds).
 
-#### The basics of Git
+## The basics of Git
 
 [to do: translate...]
 Traditionnellement, _git_ prescrit aux utilisateurs un [ensemble de commandes](https://git-scm.com/docs) à exécuter dans une console (par exemple, _Terminal_ sur MacOS ou _CMD_ sur Windows), à partir de l'intérieur d'un dépôt, pour produire des effets spécifiques. Si vous désirez utiliser _git_ localement, sur votre propre ordinateur plutôt que via un fureteur, votre ordinateur aura besoin d'une interface afin d'interpréter les commandes. Les utilisateurs qui ne cherchent qu'à utiliser des fonctionnalités de base de _git_ peuvent aujourd'hui profiter d'interfaces graphiques qui simplifient l'utilisation de _git_ via des boutons et des champs d'entrée de texte (voir plus bas). Si vous désirez quand même explorer l'interface de ligne de commande, vous devrez [télécharger la version adéquate pour votre système d'exploitation](https://git-scm.com/download).
