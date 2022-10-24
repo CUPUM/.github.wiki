@@ -19,7 +19,7 @@ To use github:
 
 If you are reading this wiki, you most likely are doing so on [GitHub's website](www.github.com).
 
-#### GUI / Desktop app
+#### Desktop app
 
 [to do: translate...]
 Pour simplifier l'expérience des utilisateurs moins familiers avec les interactions par lignes de commandes,
