@@ -80,24 +80,8 @@ If possible, abbreviations should be used for organisations with long names:
 
 ### Type
 The type describe the kind of document the file is. Common types are:
-* memo
-* aide_memoire
-* document
-* report
-* article
-* manuscript
-* draft
-* table
-* form
-* certificate
-* photo
-* picture
-* drawing
-* slide_deck
-* receipt
-* invoice
-* letter
-* email
+
+`memo` `aide_memoire` `document` `report` `article` `manuscript` `draft` `table` `form` `certificate` `photo` `picture` `drawing` `slide_deck` `receipt` `invoice` `letter` `email`
 
 ### Description
 This component corresponds roughly to the title of the document. For example, the title of an article, or a form or a certificate. 
