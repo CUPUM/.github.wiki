@@ -1,6 +1,18 @@
-The following guidelines apply to the files used at the UNESCO Chair in Urban Landscape, including those received for external partners. They do not apply, however, to programming files, which are governed by other universal standards. 
+The following guidelines apply to the files used at the UNESCO Chair in Urban Landscape, including those received for external partners. **They do not apply, however, to programming files, which are governed by other universal standards or framework-specific conventions.**
 
-## Summary
+## Repository naming
+
+The organization's repositories should be named with short `kebab-cased` titles.
+
+## Directory naming
+
+Repository directories should follow the casing guidelines detailed below for file naming. Other than that, the components used to compose directory names are left to the discretion of those creating them, keeping in mind that these ressources should be named with titles that are:
+
+- short;
+- meaningful;
+- generally author-agnostic.
+
+## File naming
 
 File naming system used at the UNESCO Chair in Urban Landscape for internal file management (exclude programming files). 
 
@@ -22,10 +34,11 @@ File naming system used at the UNESCO Chair in Urban Landscape for internal file
 * `koseki-letter-invitation_poullaouec-20220303`
 
 
-## Introduction
+### Introduction
+
 File naming consistency is a crucial part of work management, yet very few organisations provide a consistent and systematic file naming system to their collaborators. File naming constitutes an easy way to find, organise and process documents. Hence, a rigorous file naming system is useful for both individual and collaborative work. Yet, when working with others, we can easily loose track of files or file versions because of the lack of a rigorous file naming system.
 
-## Three rules: characters to avoid, components to use, and English
+### Three rules: characters to avoid, components to use, and English
 
 To increase efficiency and facilitate collaborative work, the UNESCO Chair in Urban Landscape proposes a universal, consistent and convention-based file naming system. The naming system is based on three general sets of rules:
 
@@ -33,7 +46,7 @@ To increase efficiency and facilitate collaborative work, the UNESCO Chair in Ur
 2. Use systematic components
 3. Use English, except for the description component if it’s a title
 
-## 1. Avoid non-universally supported characters
+#### 1. Avoid non-universally supported characters
 
 File names play an important role in how computers are organised. For this reason, computers interact with file names differently than with regular textual content such as this one. In other words, file name is not just text used to name a file and must follow certains rules. 
 
@@ -54,8 +67,7 @@ For these reasons, a universal file naming system should:
 * avoid using accented characters, replacing them with non-accented equivalent
   * *for example: `naïve_açai_seed` --> `naive_acai_seed`*
 
-
-## 2. Use systematic components
+#### 2. Use systematic components
 
 Every file name should include three components: 
 * `creator`
@@ -64,7 +76,8 @@ Every file name should include three components:
 
 An additional component, `date` can be added to the file name to track creation history or versions.
 
-### Creator
+##### Creator
+
 Person or entity that has created the file or published it. 
 
 If multiple people have taken part to the file creation or publication, their family names are listed alphabetically, with underscore between them: `beaudrymarchand_guillemette_koseki`.
@@ -78,12 +91,14 @@ If possible, abbreviations should be used for organisations with long names:
 * ministère des Affaires municipales et de l’Habitation du Québec --> mamh
 * Université de Montréal --> umontreal
 
-### Type
+##### Type
+
 The type describe the kind of document the file is. Common types are:
 
 `memo` `aide_memoire` `document` `report` `article` `manuscript` `draft` `table` `form` `certificate` `photo` `picture` `drawing` `slide_deck` `receipt` `invoice` `letter` `email`
 
-### Description
+##### Description
+
 This component corresponds roughly to the title of the document. For example, the title of an article, or a form or a certificate. 
 
 If necessary, more information can be added to specify who the document concerns. For example, if files correspond to various health insurance certificates, the last name of the person can be added: `blue_cross-certificate-health_insurance_koseki`
@@ -94,7 +109,8 @@ When possible, shorten the name of the description by removing determiners such 
 |---|---|---|
 | `Le plan d'action du patrimoine` | `plan_action_patrimoine ` | `heritage_action_plan` |
 
-### Date
+##### Date
+
 Dates can be added as an optional file name component when keeping track of the publication or output date, or the version. The date follows the ISO 8601: YYYYMMDD.
 
 For more precision, time can be added to the date. This is useful when various version of the same documents are output on the same day, or if several instances may be conflicting (for example several receipts from the same provider). 
@@ -103,8 +119,8 @@ The resulting date-time component takes the form: YYYYMMDD_HHMMSS, such as `2022
 
 For documents that have a publication year, but not publication month or day, only year can appear (ex. Books). 
 
+#### Use English
 
-## Use English
 English is currently the *lingua franca* for global research and business. It is also the *de facto* language use in programming. In order to insure organisation and search functions of the file naming system, we use English as the default language for all components. One exception applies to `Description`, if it corresponds to the title of a document, such as the title of an article or a form. In that case, the original title can be maintained.
 
 Ex: deleuze_guattari-book-antioedipe-1972.pdf
