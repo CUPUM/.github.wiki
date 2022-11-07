@@ -6,7 +6,7 @@ The organization's repositories should be named with short `kebab-cased` titles.
 
 ## Directory naming
 
-Repository directories as well as directories shared across team members on other platforms should follow the **casing** guidelines detailed below for file naming. Other than that, the components used to compose directory names are left to the discretion of those creating them, keeping in mind that the adopted titles should generally strive to be:
+Repository directories as well as directories shared across team members on other platforms should follow the **casing** guidelines detailed below for file naming. Other than that, the components used to compose directory names are left to the discretion of those creating them, keeping in mind that the adopted titles should favorably be:
 
 - short;
 - meaningful;
