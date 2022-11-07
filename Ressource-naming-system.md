@@ -1,4 +1,4 @@
-The following guidelines apply to the ressources used and archied at the UNESCO Chair in Urban Landscape, including those received for external partners. **They do not apply, however, to programming files, which are governed by other universal standards or framework-specific conventions.**
+The following guidelines apply to the ressources used and archived at the UNESCO Chair in Urban Landscape, including those received for external partners. **They do not apply, however, to programming files, which are governed by other universal standards or framework-specific conventions.**
 
 ## Repository naming
 
