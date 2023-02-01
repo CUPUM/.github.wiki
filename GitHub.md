@@ -36,9 +36,22 @@ GitHub offre une [interface graphique pour bureau](https://desktop.github.com/) 
 
 ## Common procedures
 
-### Creating an issue
+### Creating an *issue*
 
-(How to create an issue from start to finish (including adding assignees, description and creation of tasks, dynamic of assigning/un-assigning tasks to someone, use of hashtag numbers (!!), adding direct links to files, closing of issue…) )
+Issues are the go-to communication channels for sharing and organizing work at the chair. We use them to define both small tasks and big tasks, the latter hereafter referred to as _epics_.
+
+Issues should be as self-sufficient as possible, meaning their title and their content should outline or refer to any information a new collaborator would need to understand the task at hand. For example, in most cases, if we create an issue during a meeting or a conversation, we should not leave out describing the purpose of the task inside the issue even if this information appears obvious 
+
+**Guidelines for creating a successful issue:**
+
+1. Keep the title short and straight to the point;
+2. A good rule of thumb is to use a verb in the present tense as the first word of your title;
+3. In the _description_ part of your issue's body, add information that is not included in the title.
+   
+   Generally the description should cover these information:
+   - A short (1-3 sentences) contextualisation of what lead to this issue;
+   - An outline (1-5 sentences) framing the task(s) so collaborators can understand how we plan to tackle the work;
+4. The description can be organized in sub-sections, with or without sub-headings;
 
 ### Creating a discussion
 
