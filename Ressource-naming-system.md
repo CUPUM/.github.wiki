@@ -105,7 +105,7 @@ If necessary, more information can be added to specify who the document concerns
 
 When possible, shorten the name of the description by removing determiners such as “the”, “a”, “of” in English, or “le”, “l’”, “du” in French. 
 
-| Nom original | Nom standardisé (FR) | Nom standardisé (EN) |
+| Original name | Standardized name (FR) | Standardized name (EN) |
 |---|---|---|
 | `Le plan d'action du patrimoine` | `plan_action_patrimoine ` | `heritage_action_plan` |
 
