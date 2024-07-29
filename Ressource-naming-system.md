@@ -22,7 +22,7 @@ File naming system used at the UNESCO Chair in Urban Landscape for internal file
 4. Use English words, except for the description component if it corresponds to a document title
 
 |            | Creator | Type | Description | Date |
-|------------|---------|---------|------------|------|
+|:-----------|:--------|:-----|:------------|:-----|
 | Definition | Person or entity that has created or published the file | What this file is | Content of the file | Date and time |
 | Example    | *koseki* | *manuscript* | *defining_the_smart_city* | *20220601_164500* |
 
@@ -106,7 +106,7 @@ If necessary, more information can be added to specify who the document concerns
 When possible, shorten the name of the description by removing determiners such as “the”, “a”, “of” in English, or “le”, “l’”, “du” in French. 
 
 | Original name | Standardized name (FR) | Standardized name (EN) |
-|---|---|---|
+|:--------------|:-----------------------|:-----------------------|
 | `Le plan d'action du patrimoine` | `plan_action_patrimoine ` | `heritage_action_plan` |
 
 ##### Date
